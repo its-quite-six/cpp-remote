@@ -140,9 +140,34 @@ namespace quiteSix
 		cin >> s2;
 		cout << s2 << endl;
 	}
+
+	void test()
+	{
+		string s1("hello world");
+		cout << s1 << endl;
+
+		//cout << string::npos << endl;
+
+		if (s1 == "hello world")
+		{
+			cout << "true" << endl;
+		}
+		else
+		{
+			cout << "false" << endl;
+		}
+	}
+	void test_copy()
+	{
+		string s1("hello world");
+		string s2 = s1;
+		printf("%p\n", s1.c_str());
+		printf("%p\n", s2.c_str());
+	}
 }	
+
 int main()
 {
-	quiteSix::test_constructor();
+	quiteSix::test_copy();
 	return 0;
 }

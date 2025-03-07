@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\VS\\cpp-remote\\\u6A21\u62DF\u5B9E\u73B0string\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6180384A-131D-4194-9D69-2BF62006D5F3}|\u6A21\u62DF\u5B9E\u73B0string\\\u6A21\u62DF\u5B9E\u73B0string.vcxproj|C:\\VS\\cpp-remote\\\u6A21\u62DF\u5B9E\u73B0string\\\u6A21\u62DF\u5B9E\u73B0string\\string.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{6180384A-131D-4194-9D69-2BF62006D5F3}|\u6A21\u62DF\u5B9E\u73B0string\\\u6A21\u62DF\u5B9E\u73B0string.vcxproj|solutionrelative:\u6A21\u62DF\u5B9E\u73B0string\\string.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{6180384A-131D-4194-9D69-2BF62006D5F3}|\u6A21\u62DF\u5B9E\u73B0string\\\u6A21\u62DF\u5B9E\u73B0string.vcxproj|C:\\VS\\cpp-remote\\\u6A21\u62DF\u5B9E\u73B0string\\\u6A21\u62DF\u5B9E\u73B0string\\test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6180384A-131D-4194-9D69-2BF62006D5F3}|\u6A21\u62DF\u5B9E\u73B0string\\\u6A21\u62DF\u5B9E\u73B0string.vcxproj|solutionrelative:\u6A21\u62DF\u5B9E\u73B0string\\test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6180384A-131D-4194-9D69-2BF62006D5F3}|\u6A21\u62DF\u5B9E\u73B0string\\\u6A21\u62DF\u5B9E\u73B0string.vcxproj|C:\\VS\\cpp-remote\\\u6A21\u62DF\u5B9E\u73B0string\\\u6A21\u62DF\u5B9E\u73B0string\\string.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{6180384A-131D-4194-9D69-2BF62006D5F3}|\u6A21\u62DF\u5B9E\u73B0string\\\u6A21\u62DF\u5B9E\u73B0string.vcxproj|solutionrelative:\u6A21\u62DF\u5B9E\u73B0string\\string.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6180384A-131D-4194-9D69-2BF62006D5F3}|\u6A21\u62DF\u5B9E\u73B0string\\\u6A21\u62DF\u5B9E\u73B0string.vcxproj|C:\\VS\\cpp-remote\\\u6A21\u62DF\u5B9E\u73B0string\\\u6A21\u62DF\u5B9E\u73B0string\\test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{6180384A-131D-4194-9D69-2BF62006D5F3}|\u6A21\u62DF\u5B9E\u73B0string\\\u6A21\u62DF\u5B9E\u73B0string.vcxproj|solutionrelative:\u6A21\u62DF\u5B9E\u73B0string\\test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{6180384A-131D-4194-9D69-2BF62006D5F3}|\u6A21\u62DF\u5B9E\u73B0string\\\u6A21\u62DF\u5B9E\u73B0string.vcxproj|C:\\VS\\cpp-remote\\\u6A21\u62DF\u5B9E\u73B0string\\\u6A21\u62DF\u5B9E\u73B0string\\string.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6180384A-131D-4194-9D69-2BF62006D5F3}|\u6A21\u62DF\u5B9E\u73B0string\\\u6A21\u62DF\u5B9E\u73B0string.vcxproj|solutionrelative:\u6A21\u62DF\u5B9E\u73B0string\\string.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 393,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -30,16 +30,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "string.h",
               "DocumentMoniker": "C:\\VS\\cpp-remote\\\u6A21\u62DF\u5B9E\u73B0string\\\u6A21\u62DF\u5B9E\u73B0string\\string.h",
               "RelativeDocumentMoniker": "\u6A21\u62DF\u5B9E\u73B0string\\string.h",
               "ToolTip": "C:\\VS\\cpp-remote\\\u6A21\u62DF\u5B9E\u73B0string\\\u6A21\u62DF\u5B9E\u73B0string\\string.h",
               "RelativeToolTip": "\u6A21\u62DF\u5B9E\u73B0string\\string.h",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAfAAAA",
+              "ViewState": "AQIAAD8AAAAAAAAAAAAAAEkAAAAJAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2025-03-03T12:19:43.786Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-03-03T12:19:43.786Z"
             },
             {
               "$type": "Document",
@@ -49,20 +48,19 @@
               "RelativeDocumentMoniker": "\u6A21\u62DF\u5B9E\u73B0string\\string.cpp",
               "ToolTip": "C:\\VS\\cpp-remote\\\u6A21\u62DF\u5B9E\u73B0string\\\u6A21\u62DF\u5B9E\u73B0string\\string.cpp",
               "RelativeToolTip": "\u6A21\u62DF\u5B9E\u73B0string\\string.cpp",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAABAAAA",
+              "ViewState": "AQIAACQAAAAAAAAAAAAAACEBAAAJAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-03-03T12:19:59.363Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-03-03T12:19:59.363Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "test.cpp",
               "DocumentMoniker": "C:\\VS\\cpp-remote\\\u6A21\u62DF\u5B9E\u73B0string\\\u6A21\u62DF\u5B9E\u73B0string\\test.cpp",
               "RelativeDocumentMoniker": "\u6A21\u62DF\u5B9E\u73B0string\\test.cpp",
-              "ToolTip": "C:\\VS\\cpp-remote\\\u6A21\u62DF\u5B9E\u73B0string\\\u6A21\u62DF\u5B9E\u73B0string\\test.cpp",
-              "RelativeToolTip": "\u6A21\u62DF\u5B9E\u73B0string\\test.cpp",
-              "ViewState": "AQIAAIcAAAAAAAAAAAAAABAAAAAMAAAA",
+              "ToolTip": "C:\\VS\\cpp-remote\\\u6A21\u62DF\u5B9E\u73B0string\\\u6A21\u62DF\u5B9E\u73B0string\\test.cpp \u2B24",
+              "RelativeToolTip": "\u6A21\u62DF\u5B9E\u73B0string\\test.cpp \u2B24",
+              "ViewState": "AQIAAJoAAAAAAAAAAAAswKwAAAATAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2025-03-03T12:19:16.492Z",
               "EditorCaption": ""
