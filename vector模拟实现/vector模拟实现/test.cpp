@@ -76,6 +76,25 @@ namespace quiteSix
 
 int main()
 {
-	quiteSix::vector_test2();
+	/*quiteSix::vector_test2();*/
+	vector<int> v = { 1,2,3,4,4,5 };
+	vector<int>::iterator it = v.begin();
+	while (it!=v.end())
+	{
+		if (*it % 2 == 0)
+		{
+			v.erase(it);
+			cout << *it << endl;
+		}
+		else
+		{
+			++it;
+		}
+	}
+	for (auto& ch : v)
+	{
+		cout << ch << " ";
+	}
+	cout << endl;
 	return 0;
 }

@@ -2,70 +2,8 @@
 #include<iostream>
 #include<algorithm>
 #include<assert.h>
+#include<vector>
 using namespace std;
-
-//namespace quiteSix
-//{
-//	template<class T>
-//	class vector
-//	{
-//	public:
-//		typedef T* iterator;
-//
-//		//C++11，强制生成默认构造
-//		vector() = default;
-//
-//		~vector()
-//		{
-//			delete[] _start;
-//			_start = _finish = _end_of_storage = nullptr;
-//		}
-//
-//		size_t size()
-//		{
-//			return _finish - _start;
-//		}
-//		size_t capacity()
-//		{
-//			return _end_of_storage - _start;
-//		}
-//
-//		void reserve(size_t n)
-//		{
-//			if (n > capacity())
-//			{
-//				size_t old_size = size();
-//				T* tmp = new T[n];
-//				//拷贝数据，用赋值重载实现深拷贝
-//				for (size_t i = 0; i < old_size(); i++)
-//				{
-//					tmp[i] = _start[i];
-//				}
-//				delete[] _start;
-//				_start = tmp;
-//				_finish = tmp + old_size;
-//				_end_of_storage = tmp + n;
-//			}
-//		}
-//
-//		void push_back(const T& x)
-//		{
-//			//扩容
-//			if (_finish == _end_of_storage)
-//			{
-//				reserve(capacity() == 0 ? 4 : 2 * capacity);
-//			}
-//			//赋值重载，内存开辟时对象就创建好了
-//			*_finish = x;
-//			++_finish;
-//		}
-//	private:
-//		iterator _start = nullptr;
-//		iterator _finish = nullptr;
-//		iterator _end_of_storage = nullptr;
-//	};
-//}
-
 
 namespace quiteSix
 {

@@ -1,0 +1,5 @@
+﻿  test.cpp
+C:\VS\cpp-remote\25_3_7\25_3_7\test.cpp(161,21): warning C4018: “<”: 有符号/无符号不匹配
+C:\VS\cpp-remote\25_3_7\25_3_7\test.cpp(164,25): warning C4018: “<”: 有符号/无符号不匹配
+C:\VS\cpp-remote\25_3_7\25_3_7\test.cpp(168,22): warning C4018: “<”: 有符号/无符号不匹配
+  25_3_7.vcxproj -> C:\VS\cpp-remote\25_3_7\Debug\25_3_7.exe
