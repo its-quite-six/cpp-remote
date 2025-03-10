@@ -1,0 +1,12 @@
+﻿  test.cpp
+C:\VS\cpp-remote\25_3_6\25_3_6\test.cpp(21,24): warning C4267: “参数”: 从“size_t”转换到“_Elem”，可能丢失数据
+C:\VS\cpp-remote\25_3_6\25_3_6\test.cpp(21,24): warning C4267:         with
+C:\VS\cpp-remote\25_3_6\25_3_6\test.cpp(21,24): warning C4267:         [
+C:\VS\cpp-remote\25_3_6\25_3_6\test.cpp(21,24): warning C4267:             _Elem=char
+C:\VS\cpp-remote\25_3_6\25_3_6\test.cpp(21,24): warning C4267:         ]
+C:\VS\cpp-remote\25_3_6\25_3_6\test.cpp(26,25): warning C4267: “参数”: 从“size_t”转换到“_Elem”，可能丢失数据
+C:\VS\cpp-remote\25_3_6\25_3_6\test.cpp(26,25): warning C4267:         with
+C:\VS\cpp-remote\25_3_6\25_3_6\test.cpp(26,25): warning C4267:         [
+C:\VS\cpp-remote\25_3_6\25_3_6\test.cpp(26,25): warning C4267:             _Elem=char
+C:\VS\cpp-remote\25_3_6\25_3_6\test.cpp(26,25): warning C4267:         ]
+  25_3_6.vcxproj -> C:\VS\cpp-remote\25_3_6\Debug\25_3_6.exe
