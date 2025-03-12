@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\VS\\cpp-remote\\25_3_10\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{47AA889D-9D8B-488D-86E5-D8B9F78158A5}|25_3_10\\25_3_10.vcxproj|C:\\VS\\cpp-remote\\25_3_10\\25_3_10\\Stack_Queue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{47AA889D-9D8B-488D-86E5-D8B9F78158A5}|25_3_10\\25_3_10.vcxproj|solutionrelative:25_3_10\\Stack_Queue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{47AA889D-9D8B-488D-86E5-D8B9F78158A5}|25_3_10\\25_3_10.vcxproj|C:\\VS\\cpp-remote\\25_3_10\\25_3_10\\priority_queue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{47AA889D-9D8B-488D-86E5-D8B9F78158A5}|25_3_10\\25_3_10.vcxproj|solutionrelative:25_3_10\\priority_queue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47AA889D-9D8B-488D-86E5-D8B9F78158A5}|25_3_10\\25_3_10.vcxproj|C:\\VS\\cpp-remote\\25_3_10\\25_3_10\\Stack_Queue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{47AA889D-9D8B-488D-86E5-D8B9F78158A5}|25_3_10\\25_3_10.vcxproj|solutionrelative:25_3_10\\Stack_Queue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{47AA889D-9D8B-488D-86E5-D8B9F78158A5}|25_3_10\\25_3_10.vcxproj|C:\\VS\\cpp-remote\\25_3_10\\25_3_10\\test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -22,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 393,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -30,13 +30,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "priority_queue.h",
               "DocumentMoniker": "C:\\VS\\cpp-remote\\25_3_10\\25_3_10\\priority_queue.h",
               "RelativeDocumentMoniker": "25_3_10\\priority_queue.h",
               "ToolTip": "C:\\VS\\cpp-remote\\25_3_10\\25_3_10\\priority_queue.h",
               "RelativeToolTip": "25_3_10\\priority_queue.h",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAABAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2025-03-10T09:25:45.35Z",
               "EditorCaption": ""
@@ -51,12 +51,11 @@
               "RelativeToolTip": "25_3_10\\test.cpp",
               "ViewState": "AQIAAEEAAAAAAAAAAAAAAEgAAAANAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-03-10T06:59:51.039Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-03-10T06:59:51.039Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Stack_Queue.h",
               "DocumentMoniker": "C:\\VS\\cpp-remote\\25_3_10\\25_3_10\\Stack_Queue.h",
               "RelativeDocumentMoniker": "25_3_10\\Stack_Queue.h",
