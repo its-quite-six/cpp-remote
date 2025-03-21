@@ -1,11 +1,7 @@
 #pragma once
-#include<iostream>
-#include<assert.h>
-#include<algorithm>
-using namespace std;
 
 
-namespace qutieSix
+namespace quiteSix
 {
     // List的节点类
     template<class T>
@@ -28,11 +24,22 @@ namespace qutieSix
     {
         typedef ListNode<T>* PNode;
         typedef ListIterator<T, Ref, Ptr> Self;
+        //支持iterator自身拷贝构造，
+        //还支持了iterator到const_iterator的隐式类型转换
+        //因为begin()默认返回普通类型的迭代器iterator
+        ListIterator(const ListIterator<T, T&, T*>& l)
+            :_pNode(l._pNode)
+        {}
+        //会与隐式类型转换造成调用歧义，要另写
+        //ListIterator(const Self& l)
+        //    :_pNode(l._pNode)
+        //{}
+        //
+        ListIterator(const ListIterator<T, const T&, const T*>& l)
+            :_pNode(l._pNode)
+        {}        
         ListIterator(PNode pNode = nullptr)
             :_pNode(pNode)
-        {}
-        ListIterator(const Self& l)
-            :_pNode(l._pNode)
         {}
         T& operator*()
         {
@@ -109,6 +116,15 @@ namespace qutieSix
             {
                 push_back(*first);
                 ++first;
+            }
+        }
+        //初始化列表不能修改，要用const&接收
+        list(const initializer_list<T>& il)
+        {
+            CreateHead();
+            for (auto& ch : il)
+            {
+                push_back(ch);
             }
         }
         list(const list<T>& l)

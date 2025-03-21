@@ -1,4 +1,5 @@
-#include"list.h"
+
+
 
 //namespace quiteSix
 //{
@@ -57,10 +58,38 @@
 //        }
 //        cout << endl;
 //    }
-//};
-
+//}
+//
 //int main()
 //{
 //	qutieSix::test_list2();
 //	return 0;
 //}
+
+#include<iostream>
+#include<assert.h>
+#include<algorithm>
+using namespace std;
+#include"list.h"
+
+namespace quiteSix
+{
+	void test1()
+	{
+		list<int> lt = { 1,2,3,4,5,6,7,8,9,10 };
+		list<int>::const_iterator cit = lt.begin();
+		list<int>::const_iterator cit2 = cit;
+		while (cit2!=lt.end())
+		{
+			cout << *cit2 << " ";
+			++cit2;
+		}
+		cout << endl;
+	}
+}
+
+int main()
+{
+	quiteSix::test1();
+	return 0;
+}
