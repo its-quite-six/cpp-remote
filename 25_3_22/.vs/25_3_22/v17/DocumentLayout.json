@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\VS\\cpp-remote\\25_3_22\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E07CC9BA-2D0D-43B2-8220-3A2ED9271C8B}|25_3_22\\25_3_22.vcxproj|C:\\VS\\cpp-remote\\25_3_22\\25_3_22\\test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E07CC9BA-2D0D-43B2-8220-3A2ED9271C8B}|25_3_22\\25_3_22.vcxproj|solutionrelative:25_3_22\\test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 393,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "test.cpp",
+              "DocumentMoniker": "C:\\VS\\cpp-remote\\25_3_22\\25_3_22\\test.cpp",
+              "RelativeDocumentMoniker": "25_3_22\\test.cpp",
+              "ToolTip": "C:\\VS\\cpp-remote\\25_3_22\\25_3_22\\test.cpp",
+              "RelativeToolTip": "25_3_22\\test.cpp",
+              "ViewState": "AQIAAF0AAAAAAAAAAAAcwGkAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-22T06:17:03.433Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
