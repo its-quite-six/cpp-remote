@@ -1,0 +1,3 @@
+﻿  test.cpp
+C:\VS\cpp-remote\AVL树模拟实现\AVL树模拟实现\test.cpp(42,12): warning C4244: “参数”: 从“time_t”转换到“unsigned int”，可能丢失数据
+  AVL树模拟实现.vcxproj -> C:\VS\cpp-remote\AVL树模拟实现\Debug\AVL树模拟实现.exe

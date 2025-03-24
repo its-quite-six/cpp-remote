@@ -1,0 +1,7 @@
+﻿  test.cpp
+C:\VS\cpp-remote\AVL树模拟实现\AVL树模拟实现\test.cpp(42,12): warning C4244: “参数”: 从“time_t”转换到“unsigned int”，可能丢失数据
+  正在生成代码
+  Previous IPDB and IOBJ mismatch, fall back to full compilation.
+  All 98 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  已完成代码的生成
+  AVL树模拟实现.vcxproj -> C:\VS\cpp-remote\AVL树模拟实现\Release\AVL树模拟实现.exe
