@@ -222,33 +222,6 @@ namespace hash_bucket
 			}
 		}
 
-
-		//h为_bucket[hashi]位置的指针的引用(即头结点指针的引用)
-		// newnode为新节点的指针
-		void _insert(Node*& h, Node* newnode)
-		{
-			//因为扩容时也要复用这段尾插的逻辑
-			//扩容时拿下的是旧节点，next要统一置空
-			newnode->_next = nullptr;
-			Node* cur = h;
-			//cur为头结点的指针
-			if (cur == nullptr)
-			{
-				h = newnode;
-			}
-			else
-			{
-				//将newnode尾插，cur找尾
-				Node* prev = nullptr;
-				while (cur)
-				{
-					prev = cur;
-					cur = cur->_next;
-				}
-				prev->_next = newnode;
-			}
-		}
-
 		bool insert(const pair<K, V>& kv)
 		{
 			if (find(kv.first))
@@ -269,12 +242,13 @@ namespace hash_bucket
 						Node* cur = _bucket[i];
 						Node* next = cur->_next;
 						//cur即为当前遍历的节点
-						// 将其移动到新的哈希桶中
+						// 将其 头插 到新的哈希桶中
 						while (cur)
 						{
 							size_t hashi = hash(cur->_kv.first) % newsz;
-							//第一个参数传hashi映射新表位置的头指针的引用
-							_insert(newbucket[hashi], cur);
+							//头插，cur head，cur成为新的头
+							cur->_next = newbucket[hashi];
+							newbucket[hashi] = cur;
 							//迭代
 							cur = next;
 							if (cur)
@@ -287,9 +261,10 @@ namespace hash_bucket
 			}
 			Hash hash;
 			size_t hashi = hash(kv.first) % _bucket.size();
-			Node* cur = _bucket[hashi];
 			Node* newnode = new Node(kv);
-			_insert(_bucket[hashi], newnode);
+			//头插，newnode head，newnode成为新的头
+			newnode->_next = _bucket[hashi];
+			_bucket[hashi] = newnode;
 			++_n;
 			return true;
 		}
