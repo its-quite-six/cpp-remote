@@ -1,0 +1,13 @@
+﻿  test.cpp
+C:\VS\cpp-remote\Graph\Graph\Graph.h(17,23): warning C4267: “=”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“test.cpp”)
+      C:\VS\cpp-remote\Graph\Graph\Graph.h(17,23):
+      模板实例化上下文(最早的实例化上下文)为
+          C:\VS\cpp-remote\Graph\Graph\test.cpp(10,22):
+          查看对正在编译的 类 模板 实例化“matrix::graph<std::string,int,2147483647,false>”的引用
+          C:\VS\cpp-remote\Graph\Graph\Graph.h(11,3):
+          在编译 类 模板 成员函数“matrix::graph<std::string,int,2147483647,false>::graph(const std::vector<std::string,std::allocator<std::string>> &)”时
+              C:\VS\cpp-remote\Graph\Graph\test.cpp(10,23):
+              请参阅 "matrix::test_constructor" 中对 "matrix::graph<std::string,int,2147483647,false>::graph" 的第一个引用
+  
+  Graph.vcxproj -> C:\VS\cpp-remote\Graph\x64\Debug\Graph.exe
