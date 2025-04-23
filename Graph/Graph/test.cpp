@@ -220,6 +220,58 @@ namespace matrix
 		}
 		cout << endl;
 	}
+
+	void TestTopologicalSort()
+	{
+		//string s("ABCDE");
+		//vector<char> v(s.begin(), s.end());
+		//graph<char, int, INT_MAX, true> g(v);
+		//g.addEdge('A', 'B', 1);
+		//g.addEdge('A', 'C', 1);
+		//g.addEdge('A', 'D', 1);
+
+		//g.addEdge('B', 'C', 2);
+		//g.addEdge('D', 'E', 2);
+
+		//g.addEdge('C', 'E', 3);
+
+		//vector<char> sort = g.TopologicalSort();
+		//if (sort.size() < s.size())
+		//{
+		//	cout << "存在环" << endl;
+		//}
+		//else
+		//{
+		//	for (auto ch : sort)
+		//	{
+		//		cout << ch << " ";
+		//	}
+		//	cout << endl;
+		//}
+
+
+		string s("01");
+		vector<char> v(s.begin(), s.end());
+		graph<char, int, INT_MAX, true> g(v);
+		g.addEdge('1', '0', 100);
+		g.addEdge('0', '1', 100);
+
+
+
+		vector<char> sort = g.TopologicalSort();
+		if (sort.size() < s.size())
+		{
+			cout << "存在环" << endl;
+		}
+		else
+		{
+			for (auto ch : sort)
+			{
+				cout << ch << " ";
+			}
+			cout << endl;
+		}
+	}
 }
 
 
@@ -227,7 +279,8 @@ int main()
 {
 	try
 	{
-		matrix::TestFloydWarShall();
+		//matrix::TestFloydWarShall();
+		matrix::TestTopologicalSort();
 	}
 	catch(const string& s)
 	{

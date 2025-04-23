@@ -568,6 +568,62 @@ namespace matrix
 			}
 		}
 
+		//拓扑排序
+		//每次选择入度为0的点，删除点和对应的边
+		vector<V> TopologicalSort()
+		{
+			size_t n = _vertex.size();
+			vector<V> ret;
+			if (Direction == false)
+			{
+				return ret;
+			}
+			//定义一个临时存边的矩阵
+			vector<vector<W>> matrix = _matrix;
+			vector<bool> selected(n, false);
+			int cnt = n;
+			while (cnt--)
+			{
+				bool select = false;
+				//遍历顶点集选点
+				for (size_t i = 0; i < n; ++i)
+				{
+					if (selected[i] == false)
+					{
+						//查看一列，有无入边
+						size_t j = 0;
+						for (; j < n; ++j)
+						{
+							//有入边
+							if (matrix[j][i] != MAX_W)
+							{
+								break;
+							}
+						}
+						//无入边，选择这个点，删除它的出边
+						if (j == n)
+						{
+							selected[i] = true;
+							ret.emplace_back(_vertex[i]);
+							select = true;
+							for (size_t k = 0; k < n; ++k)
+							{
+								matrix[i][k] = MAX_W;
+							}
+							break;
+						}
+					}
+				}
+				//没有选出点，图中有环
+				if (select == false)
+				{
+					return ret;
+				}
+			}
+
+			return ret;
+		}
+
 	private:
 		vector<V> _vertex;  //顶点集合
 		map<V, int> _indexMap;  //顶点映射下标
