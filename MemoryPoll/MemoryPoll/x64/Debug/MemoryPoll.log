@@ -1,0 +1,19 @@
+﻿  CentralCache.cpp
+C:\VS\cpp-remote\MemoryPoll\MemoryPoll\Common.h(160,22): warning C4334: “<<”: 32 位移位的结果被隐式转换为 64 位(是否希望进行 64 位移位?)
+  (编译源文件“CentralCache.cpp”)
+  
+  main.cpp
+  PageCache.cpp
+C:\VS\cpp-remote\MemoryPoll\MemoryPoll\Common.h(160,22): warning C4334: “<<”: 32 位移位的结果被隐式转换为 64 位(是否希望进行 64 位移位?)
+  (编译源文件“PageCache.cpp”)
+  
+  ThreadCache.cpp
+C:\VS\cpp-remote\MemoryPoll\MemoryPoll\Common.h(160,22): warning C4334: “<<”: 32 位移位的结果被隐式转换为 64 位(是否希望进行 64 位移位?)
+  (编译源文件“ThreadCache.cpp”)
+  
+  UnitTest.cpp
+C:\VS\cpp-remote\MemoryPoll\MemoryPoll\Common.h(160,22): warning C4334: “<<”: 32 位移位的结果被隐式转换为 64 位(是否希望进行 64 位移位?)
+  (编译源文件“UnitTest.cpp”)
+  
+  正在生成代码...
+  MemoryPoll.vcxproj -> C:\VS\cpp-remote\MemoryPoll\x64\Debug\MemoryPoll.exe

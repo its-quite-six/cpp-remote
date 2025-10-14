@@ -1,0 +1,6 @@
+C:\VS\cpp-remote\MemoryPoll\MemoryPoll\BenchMark.cpp;C:\VS\cpp-remote\MemoryPoll\MemoryPoll\Release\BenchMark.obj
+C:\VS\cpp-remote\MemoryPoll\MemoryPoll\CentralCache.cpp;C:\VS\cpp-remote\MemoryPoll\MemoryPoll\Release\CentralCache.obj
+C:\VS\cpp-remote\MemoryPoll\MemoryPoll\main.cpp;C:\VS\cpp-remote\MemoryPoll\MemoryPoll\Release\main.obj
+C:\VS\cpp-remote\MemoryPoll\MemoryPoll\PageCache.cpp;C:\VS\cpp-remote\MemoryPoll\MemoryPoll\Release\PageCache.obj
+C:\VS\cpp-remote\MemoryPoll\MemoryPoll\ThreadCache.cpp;C:\VS\cpp-remote\MemoryPoll\MemoryPoll\Release\ThreadCache.obj
+C:\VS\cpp-remote\MemoryPoll\MemoryPoll\UnitTest.cpp;C:\VS\cpp-remote\MemoryPoll\MemoryPoll\Release\UnitTest.obj
